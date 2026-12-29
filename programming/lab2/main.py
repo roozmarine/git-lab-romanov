@@ -30,7 +30,7 @@ x = [randint(1, 10) for _ in range(n)]
 y = [randint(1, 10) for _ in range(n)]
 equal_count = 0
 
-print(f'Old x: {x}\nOld y: {giy}\n')
+print(f'Old x: {x}\nOld y: {y}\n')
 
 for i in range(n):
     if x[i] != y[n - i - 1]:
