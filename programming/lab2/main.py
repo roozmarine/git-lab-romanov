@@ -39,3 +39,16 @@ for i in range(n):
         equal_count += 1
 
 print(f'New x: {x}\nNew y: {y}\nCounts of equal = {equal_count}')
+
+# 3
+n = int(input('Enter n: '))
+a = [randint(1, 10) for _ in range(n)]
+
+print(f'Array a: {a}')
+
+first_min = min(a)
+a.remove(first_min)
+second_min = min(a)
+total = first_min + second_min
+
+print(f'Sum of two minimums: {total}')
