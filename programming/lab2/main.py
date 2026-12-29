@@ -52,3 +52,20 @@ second_min = min(a)
 total = first_min + second_min
 
 print(f'Sum of two minimums: {total}')
+
+# 4
+n = int(input('Enter n: '))
+limit = float(input('Enter a limit: '))
+array = [randint(1, 10) for _ in range(n)]
+is_found = False
+
+print(f'Array is {array}, limit is: {limit}')
+
+for i in range(n):
+    if array[i]**2 > limit:
+        is_found = True
+        print(f'Index is {i + 1}')
+        break
+
+if is_found == False:
+    print("There's no required nums")
