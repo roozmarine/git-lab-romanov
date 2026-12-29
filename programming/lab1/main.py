@@ -20,3 +20,12 @@ print(f'Number of pairs: {count}')
 word = str(input('Enter a word: '))
 print(word.index('e'))
 print(word.rindex('e'))
+
+# 4
+word = str(input('Enter a word: '))
+word = word.replace(' ', '')
+word_opposite = word[::-1]
+if word == word_opposite:
+    print('This word is a palindrome')
+else:
+    print("This word isn't a palindrome")
