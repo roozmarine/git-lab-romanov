@@ -23,3 +23,19 @@ elif even_count < odd_count:
     print('More odd nums')
 else:
     print('Quantity of nums is equal')
+
+# 2
+n = int(input('Enter n: '))
+x = [randint(1, 10) for _ in range(n)]
+y = [randint(1, 10) for _ in range(n)]
+equal_count = 0
+
+print(f'Old x: {x}\nOld y: {giy}\n')
+
+for i in range(n):
+    if x[i] != y[n - i - 1]:
+        x[i], y[n - i - 1] = y[n - i - 1], x[i]
+    else:
+        equal_count += 1
+
+print(f'New x: {x}\nNew y: {y}\nCounts of equal = {equal_count}')
