@@ -1,0 +1,138 @@
+﻿<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>lb8.3</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h1 id="лабораторная-работа-№8.-основы-языка-разметки-markdown.">Лабораторная работа №8. Основы языка разметки Markdown.</h1>
+<h2 id="выполнил-романов-михаил-эдуардович-группа-озфм-12-26-проверила-орешкина-татьяна-геннадьевна">Выполнил: Романов Михаил Эдуардович, группа ОЗФМ-12-26 Проверила: Орешкина Татьяна Геннадьевна</h2>
+<h2 id="форматирование-текста">Форматирование текста</h2>
+<p><strong>Множества целых чисел (Z)</strong> достаточно для счёта целых объектов. <em>Но реальный мир требует точности:</em></p>
+<ul>
+<li>Разделить 1 пиццу на 3 равные части.</li>
+<li>Указать цену товара: 149,90 рубля.</li>
+<li>Задать допуск при изготовлении детали: 10,05±0,01 мм.</li>
+<li>Рассчитать вероятность события: 0,75 (<s>или 75%</s>).</li>
+</ul>
+<p>Для этого вводятся <em><strong>дроби</strong></em>, которые вместе с целыми числами образуют множество <strong>рациональных чисел</strong>.</p>
+<p>Встроенный код на Python (<code>print(x * 2)</code>) и блок кода:</p>
+<pre class=" language-python"><code class="prism  language-python">x <span class="token operator">=</span> <span class="token builtin">int</span><span class="token punctuation">(</span><span class="token builtin">input</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span>
+<span class="token keyword">print</span><span class="token punctuation">(</span>x <span class="token operator">*</span> <span class="token number">2</span><span class="token punctuation">)</span>
+</code></pre>
+<h2 id="списки">Списки</h2>
+<p>Маркированный список из 4 пунктов (разные символы <code>-</code>, <code>*</code>, <code>+</code>):</p>
+<ul>
+<li>математический анализ,</li>
+</ul>
+<ul>
+<li>аналитическая геометрия,</li>
+</ul>
+<ul>
+<li>информатика,</li>
+</ul>
+<ul>
+<li>основы программирования</li>
+</ul>
+<p>Нумерованный список из 5 пунктов:</p>
+<ol>
+<li>математический анализ,</li>
+<li>аналитическая геометрия,</li>
+<li>информатика,</li>
+<li>основы программирования,</li>
+<li>введение в специальность.</li>
+</ol>
+<p>Вложенный список (маркированный внутри нумерованного):</p>
+<ol>
+<li>Введение
+<ul>
+<li>Актуальность темы</li>
+<li>Цели и задачи</li>
+</ul>
+</li>
+<li>Основная часть
+<ul>
+<li>Теоретические основы</li>
+<li>Понятие информации
+<ul>
+<li>Свойства информации</li>
+<li>Практические примеры</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Заключение
+<ul>
+<li>Выводы</li>
+<li>Рекомендации</li>
+</ul>
+</li>
+</ol>
+<h2 id="ссылки-и-изображения">Ссылки и изображения</h2>
+<ul>
+<li>Сайт факультета: <a href="https://pmfit-chgu.ru">https://pmfit-chgu.ru</a></li>
+<li>Справочник по синтаксису: <a href="https://markdownguide.org">Markdown Guide</a></li>
+<li>Ссылка на второй документ: <a href="./second_file.md">Дополнительный файл</a></li>
+</ul>
+<p>Изображение:</p>
+<p><img src="https://markdownguide.org/assets/images/tux.png" alt="Пингвин Tux"></p>
+<h2 id="блоки-цитат">Блоки цитат</h2>
+<blockquote>
+<p>Чтобы параграф отобразился как цитата, нужно поставить перед ним закрывающую угловую скобку &gt;.</p>
+</blockquote>
+<h2 id="таблица-и-разделители">Таблица и разделители</h2>
+<hr>
+
+<table>
+<thead>
+<tr>
+<th align="center">№ п/п</th>
+<th align="left">ФИО</th>
+<th align="center">Группа</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">1</td>
+<td align="left">Романов М.Э.</td>
+<td align="center">ОЗФМ-12-26</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="left">Сытин Г.М.</td>
+<td align="center">ФМ-12-24</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="left">Борисов А.С.</td>
+<td align="center">ПР-21-26</td>
+</tr>
+</tbody>
+</table><hr>
+<h2 id="расширенные-возможности">Расширенные возможности</h2>
+<p>Эмодзи и интерактивный список задач: 😊🔥👍✅</p>
+<ul>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" checked="true" disabled=""> Изучить базовый синтаксис Markdown</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" checked="true" disabled=""> Оформить документ по образцу методички</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" checked="true" disabled=""> Добавить таблицу, цитату и изображение</li>
+<li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled=""> Сдать работу на проверку</li>
+</ul>
+<p>Пример сноски в тексте<sup class="footnote-ref"><a href="#fn1" id="fnref1">1</a></sup>.</p>
+<h2 id="итоговый-документ">Итоговый документ</h2>
+<p>Работу выполнил: Романов Михаил Эдуардович, группа ОЗФМ-12-26<br>
+Проверила: Орешкина Татьяна Геннадьевна</p>
+<hr class="footnotes-sep">
+<section class="footnotes">
+<ol class="footnotes-list">
+<li id="fn1" class="footnote-item"><p>Лабораторная работа выполнена в онлайн-редакторе StackEdit. <a href="#fnref1" class="footnote-backref">↩︎</a></p>
+</li>
+</ol>
+</section>
+</div>
+</body>
+
+</html>
