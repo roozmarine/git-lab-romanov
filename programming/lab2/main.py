@@ -1,0 +1,25 @@
+#var 32
+from random import randint
+
+# 1
+n = int(input('Enter n: '))
+array = [randint(1, 10) for _ in range(n)]
+even_count = 0
+odd_count = 0
+
+print(f'n = {n}, array: {array}')
+
+for number in array:
+    if number % 2 == 0:
+        even_count += 1
+    else:
+        odd_count += 1
+
+print(f'Quantity of even: {even_count}, quantity of odd: {odd_count}')
+
+if even_count > odd_count:
+    print('More even nums')
+elif even_count < odd_count:
+    print('More odd nums')
+else:
+    print('Quantity of nums is equal')
