@@ -31,7 +31,7 @@ else:
     print("This word isn't a palindrome")
 
 # 5
-word = str(input('Enter a word: '))
+word = str(input('Enter a word: ')) + ' '
 
 current = 0
 max_num = 0
@@ -42,6 +42,6 @@ for i in range(len(word)):
     else:
         if current > max_num:
             max_num = current
-            current = 0
+        current = 0
 
 print(f'max num is {max_num}')
