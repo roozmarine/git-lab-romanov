@@ -15,3 +15,8 @@ for i in range(len(word) - 1):
         count += 1
 
 print(f'Number of pairs: {count}')
+
+# 3
+word = str(input('Enter a word: '))
+print(word.index('e'))
+print(word.rindex('e'))
