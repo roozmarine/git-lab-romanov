@@ -52,6 +52,8 @@
 
 &nbsp; 
 
+**Веб-страница проекта:** [https://roozmarine.github.io/git-lab-romanov/](https://roozmarine.github.io/git-lab-romanov/)
+
 2026
 
 </div>
