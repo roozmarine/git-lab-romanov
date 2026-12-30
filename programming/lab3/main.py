@@ -5,7 +5,7 @@
 count = 0
 
 while True:
-    print('Enter a pair:')
+    print('Enter a pair(a, b):')
     a = int(input())
     b = int(input())
 
@@ -19,7 +19,7 @@ print("Nums of pairs::", count)
 # 2
 
 while True:
-    print('Enter numbers:')
+    print('Enter three numbers(a, b, c):')
     a = int(input())
     b = int(input())
     c = int(input())
