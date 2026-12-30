@@ -19,7 +19,7 @@ print("Nums of pairs::", count)
 # 2
 
 while True:
-    print('Enter three numbers(a, b, c):')
+    print('Enter three numbers (a, b, c):')
     a = int(input())
     b = int(input())
     c = int(input())
@@ -27,7 +27,7 @@ while True:
     if a == 0 and b == 0 and c == 0:
         break
     else:
-        if (a + b) > c and (a + c) > b and (c + b) > a:
+        if a > 0 and b > 0 and c > 0 and (a + b) > c and (a + c) > b and (c + b) > a:
             print('These numbers can be sides of a triangle.')
         else:
             print("These numbers can't be sides of a triangle.")
