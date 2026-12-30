@@ -43,6 +43,15 @@
 
 <div align="center">
 
+## Пройденные курсы:
+
+| Название курса | Платформа | Сертификат |
+| :--- | :--- | :--- |
+| Основы Git и GitHub | Stepik | [Открыть](certificates/certificate1.png) |
+| Система контроля версий. Git/Gitlab | Stepik | [Открыть](certificates/certificate2.png) |
+
+&nbsp; 
+
 2026
 
 </div>
